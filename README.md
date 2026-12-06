@@ -37,6 +37,7 @@ My Leetcode problem Collection
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2124-check-if-all-as-appears-before-all-bs](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
