@@ -13,6 +13,7 @@ My Leetcode problem Collection
 | [0053-maximum-subarray](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0053-maximum-subarray/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0643-maximum-average-subarray-i](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0704-binary-search](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0704-binary-search/) | Easy |
 | [0735-asteroid-collision](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0735-asteroid-collision/) | Medium |
@@ -58,6 +59,7 @@ My Leetcode problem Collection
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0658-find-k-closest-elements](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0658-find-k-closest-elements/) | Medium |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 ## Prefix Sum
