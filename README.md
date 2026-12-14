@@ -36,6 +36,7 @@ My Leetcode problem Collection
 | [0022-generate-parentheses](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0022-generate-parentheses/) | Medium |
 | [0345-reverse-vowels-of-a-string](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0394-decode-string](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0394-decode-string/) | Medium |
+| [0657-robot-return-to-origin](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0657-robot-return-to-origin/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1768-merge-strings-alternately/) | Easy |
@@ -147,6 +148,7 @@ My Leetcode problem Collection
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0657-robot-return-to-origin](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0735-asteroid-collision](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0735-asteroid-collision/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Tree
