@@ -13,6 +13,7 @@ My Leetcode problem Collection
 | [0053-maximum-subarray](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0053-maximum-subarray/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0658-find-k-closest-elements](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0704-binary-search](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0704-binary-search/) | Easy |
 | [0735-asteroid-collision](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0735-asteroid-collision/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
@@ -49,12 +50,14 @@ My Leetcode problem Collection
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0658-find-k-closest-elements](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0658-find-k-closest-elements/) | Medium |
 | [0704-binary-search](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0704-binary-search/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0658-find-k-closest-elements](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0658-find-k-closest-elements/) | Medium |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -100,6 +103,7 @@ My Leetcode problem Collection
 | [0027-remove-element](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0027-remove-element/) | Easy |
 | [0141-linked-list-cycle](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0141-linked-list-cycle/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
+| [0658-find-k-closest-elements](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0658-find-k-closest-elements/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1768-merge-strings-alternately/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -139,6 +143,7 @@ My Leetcode problem Collection
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0015-3sum/) | Medium |
+| [0658-find-k-closest-elements](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0658-find-k-closest-elements/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -195,4 +200,8 @@ My Leetcode problem Collection
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0207-course-schedule/) | Medium |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0658-find-k-closest-elements](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0658-find-k-closest-elements/) | Medium |
 <!---LeetCode Topics End-->
