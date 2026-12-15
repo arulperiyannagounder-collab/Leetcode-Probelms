@@ -33,6 +33,7 @@ My Leetcode problem Collection
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0005-longest-palindromic-substring](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0020-valid-parentheses](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0022-generate-parentheses/) | Medium |
 | [0345-reverse-vowels-of-a-string](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
@@ -75,6 +76,7 @@ My Leetcode problem Collection
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0022-generate-parentheses](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0022-generate-parentheses/) | Medium |
 | [0053-maximum-subarray](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0053-maximum-subarray/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
@@ -102,6 +104,7 @@ My Leetcode problem Collection
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0015-3sum](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0015-3sum/) | Medium |
 | [0027-remove-element](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0027-remove-element/) | Easy |
 | [0141-linked-list-cycle](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0141-linked-list-cycle/) | Easy |
@@ -208,4 +211,8 @@ My Leetcode problem Collection
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0658-find-k-closest-elements](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0658-find-k-closest-elements/) | Medium |
+## Manacher
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0005-longest-palindromic-substring](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0005-longest-palindromic-substring/) | Medium |
 <!---LeetCode Topics End-->
