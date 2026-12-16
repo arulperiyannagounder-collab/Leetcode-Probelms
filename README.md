@@ -18,6 +18,7 @@ My Leetcode problem Collection
 | [0704-binary-search](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0704-binary-search/) | Easy |
 | [0735-asteroid-collision](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0735-asteroid-collision/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+| [0929-unique-email-addresses](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0929-unique-email-addresses/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 | [2073-time-needed-to-buy-tickets](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
@@ -28,6 +29,7 @@ My Leetcode problem Collection
 | [0001-two-sum](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0141-linked-list-cycle](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0141-linked-list-cycle/) | Easy |
+| [0929-unique-email-addresses](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0929-unique-email-addresses/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -39,6 +41,7 @@ My Leetcode problem Collection
 | [0345-reverse-vowels-of-a-string](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0394-decode-string](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0394-decode-string/) | Medium |
 | [0657-robot-return-to-origin](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0657-robot-return-to-origin/) | Easy |
+| [0929-unique-email-addresses](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/0929-unique-email-addresses/) | Easy |
 | [1071-greatest-common-divisor-of-strings](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1209-remove-all-adjacent-duplicates-in-string-ii/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/arulperiyannagounder-collab/Leetcode-Probelms/tree/main/1768-merge-strings-alternately/) | Easy |
